@@ -2,54 +2,6 @@
   {
     "servicio": "",
     "beneficio": "",
-    "titulo": "ChatGPT Plus gratis 1 año para veteranos y militares militarizado en transición, principalmente enfocado en EE.UU., para facilitar su inserción laboral civil. Requisitos: Acreditar estatus de veterano o militar en transición. Instrucciones: Inscribirse y verificar la condición militar a través del programa oficial de OpenAI. Países: EE.UU. Caducidad: desconocida. Servicio: ChatGPT Plus (OpenAI). Beneficio: 1 año gratis de suscripción a ChatGPT Plus. Requisitos: Estatus de veterano o militar en servicio activo en transición. Instrucciones: Acceder al portal de la iniciativa de OpenAI y validar la identidad militar. Países: EE.UU. Caducidad: desconocida.",
-    "link": "https://openai.com/index/chatgpt-plus-for-veterans",
-    "source": "OpenAI News",
-    "sent_at": "2026-11-11T09:37:26.158209"
-  },
-  {
-    "servicio": "",
-    "beneficio": "",
-    "titulo": "Skills gratis para Claude Code con FN2 AI por API key",
-    "link": "https://fn2.ai/claude",
-    "source": "Hacker News",
-    "sent_at": "2026-11-11T17:57:29.010402"
-  },
-  {
-    "servicio": "",
-    "beneficio": "",
-    "titulo": "Whisperstream – Dictado local open source para Windows gratis (MIT)",
-    "link": "https://whisperstream.io",
-    "source": "Hacker News",
-    "sent_at": "2026-11-11T17:57:35.737323"
-  },
-  {
-    "servicio": "",
-    "beneficio": "",
-    "titulo": "Cliente API iOS y Mac gratis con sincronización iCloud y MCP para Claude Code/Postman alternative (Open Source/Gratis). Servicio: API Client para iOS y Mac. Beneficio: Cliente nativo de 5MB gratuito y open source para pruebas de API con sincronización en iCloud y soporte MCP para Claude. Requisitos: Dispositivo iOS o Mac. Instrucciones: Descargar y utilizar el cliente open source. Paises: Global. Caducidad: desconocida.",
-    "link": "https://www.pokharel.net/2026/11/12/api-man-a-native-ios-mac-postman-like-client-without-electron/",
-    "source": "Hacker News",
-    "sent_at": "2026-11-13T01:14:14.278250"
-  },
-  {
-    "servicio": "",
-    "beneficio": "",
-    "titulo": "ChatGPT para investigadores académicos gratis 200k plazas",
-    "link": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-    "source": "OpenAI News",
-    "sent_at": "2026-11-16T18:42:05.977611"
-  },
-  {
-    "servicio": "",
-    "beneficio": "",
-    "titulo": "Wake: App macOS open-source para monitorizar tokens Claude Code gratis (MIT). Servicio: Wake / Claude Code. Beneficio: Aplicación open-source gratuita para macOS para optimizar el uso de tokens y rastrear peticiones en Claude Code. Requisitos: macOS y Claude Code. Instrucciones: Descargar desde GitHub y configurar localmente. Paises: Global. Caducidad: desconocida.",
-    "link": "https://rcruz.dev/wake/",
-    "source": "Hacker News",
-    "sent_at": "2026-11-17T13:40:01.938735"
-  },
-  {
-    "servicio": "",
-    "beneficio": "",
     "titulo": "agent-mcts para Claude Code gratis (Open Source)",
     "link": "https://github.com/natsu0529/agent-mcts",
     "source": "Hacker News",
@@ -70,5 +22,13 @@
     "link": "https://slickdeals.net/f/20388732-ymmv-gemini-ai-pro-youtube-premium-lite-5tb-google-one-much-more-99-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "source": "Slickdeals",
     "sent_at": "2026-11-25T02:38:22.492013"
+  },
+  {
+    "servicio": "",
+    "beneficio": "",
+    "titulo": "Qualia: 50 horas de GPU gratis para agentes de IA de investigación autónomaa y agentes de IA autónomos de investigación creativa",
+    "link": "https://news.ycombinator.com/item?id=50718595",
+    "source": "Hacker News",
+    "sent_at": "2026-12-01T22:54:49.330920"
   }
 ]
