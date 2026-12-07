@@ -2,22 +2,6 @@
   {
     "servicio": "",
     "beneficio": "",
-    "titulo": "agent-mcts para Claude Code gratis (Open Source)",
-    "link": "https://github.com/natsu0529/agent-mcts",
-    "source": "Hacker News",
-    "sent_at": "2026-11-21T20:37:01.608162"
-  },
-  {
-    "servicio": "",
-    "beneficio": "",
-    "titulo": "Google Gemini 50% descuento en planes anuales Black Friday",
-    "link": "https://slickdeals.net/f/20365704-google-gemini-ai-annual-plans-50-off-during-their-black-friday-sale?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "source": "Slickdeals",
-    "sent_at": "2026-11-22T02:23:01.597991"
-  },
-  {
-    "servicio": "",
-    "beneficio": "",
     "titulo": "Gemini AI Pro con 5TB Google One por $99.99/año\",",
     "link": "https://slickdeals.net/f/20388732-ymmv-gemini-ai-pro-youtube-premium-lite-5tb-google-one-much-more-99-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "source": "Slickdeals",
@@ -38,5 +22,13 @@
     "link": "https://openai.com/index/expanding-ai-access-california-government",
     "source": "OpenAI News",
     "sent_at": "2026-12-04T21:02:01.711264"
+  },
+  {
+    "servicio": "",
+    "beneficio": "",
+    "titulo": "Ayigora - 7 dias gratis de prueba en IA de Claude Socratico",
+    "link": "https://ayigora.com",
+    "source": "Hacker News",
+    "sent_at": "2026-12-07T03:39:07.397532"
   }
 ]
